@@ -1,4 +1,4 @@
-# DharmaMitra
+# DharmaMitra Deepseek Harness Plugin
 
 Adds three model-facing tools and one workflow skill that drive the public, unauthenticated DharmaMitra and DharmaNexus APIs. It is the DeepSeek Harness counterpart of the DharmaMitra Claude Code starter pack, packaged as a profile bundle instead of a project checkout.
 
