@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DharmaMitra",
+    "description": "Translate classical Buddhist texts from Tibetan, Chinese, Pali, and Sanskrit witnesses, search the canonical corpus for parallels and variants, and map a text's intertextual overlaps through the public DharmaMitra and DharmaNexus APIs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

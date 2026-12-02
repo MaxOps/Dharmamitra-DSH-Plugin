@@ -1,0 +1,5 @@
+# DharmaMitra plugin rows. Installing the bundle selects it and inserts these
+# entries after the shipped layers.
+- insert:
+    - id: dharmamitra
+      name: '@local/dsh-dharmamitra'
